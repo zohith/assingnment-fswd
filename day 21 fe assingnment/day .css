@@ -1,0 +1,75 @@
+/* Basic Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Hero Section Base (Mobile First) */
+.hero {
+    background-color: #f4f7f6;
+    padding: 50px 20px;
+    display: flex;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column; /* Stacked on mobile */
+    gap: 30px;
+    text-align: center; /* Center text on mobile */
+}
+
+/* Content Styling */
+.hero-content h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Image Styling */
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- Responsive Media Query (Desktop) --- */
+@media (min-width: 768px) {
+    .hero-container {
+        flex-direction: row; /* Horizontal on desktop */
+        align-items: center;
+        text-align: left;
+    }
+    
+    .hero-content, .hero-image {
+        flex: 1; /* Equal width columns */
+    }
+    
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+}
